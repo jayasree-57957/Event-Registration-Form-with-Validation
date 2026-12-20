@@ -1,0 +1,54 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+  background: #f3f6fb;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.page { width: 100%; padding: 28px 16px; }
+.form-card {
+  width: min(100%, 650px); margin: 0 auto; padding: 28px;
+  background: #fff; border: 1px solid #d8dfeb; border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(25, 43, 75, .08);
+}
+.eyebrow { margin: 0 0 8px; color: #344e83; font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 0; font-size: clamp(1.8rem, 7vw, 2.4rem); }
+.intro { margin: 10px 0 26px; color: #48556b; line-height: 1.55; }
+.field { display: grid; gap: 8px; margin: 0 0 19px; }
+label, legend { font-weight: 700; }
+label span, legend span { color: #9b1c1c; }
+input:not([type="radio"]):not([type="checkbox"]), select {
+  width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid #8793a8;
+  border-radius: 8px; background: #fff; color: #172033; font: inherit;
+}
+input:focus-visible, select:focus-visible, button:focus-visible {
+  outline: 3px solid #155eef; outline-offset: 3px;
+}
+.hint { color: #48556b; }
+.error { min-height: 0; color: #9b1c1c; font-weight: 600; }
+.error:not(:empty) { padding-top: 2px; }
+[aria-invalid="true"] { border-color: #9b1c1c !important; }
+.choice-group { border: 0; padding: 0; }
+.choice-group legend { margin-bottom: 10px; }
+.option { display: flex; align-items: center; gap: 10px; font-weight: 400; line-height: 1.45; }
+.option input { width: 18px; height: 18px; accent-color: #244a91; flex: 0 0 auto; }
+.terms-field { margin-top: 4px; }
+button {
+  width: 100%; min-height: 48px; padding: 12px 18px; border: 0; border-radius: 8px;
+  background: #173d7a; color: #fff; font: inherit; font-weight: 700; cursor: pointer;
+}
+button:hover { background: #102e60; }
+.required-note { margin: 12px 0 0; color: #48556b; font-size: .88rem; }
+.confirmation { margin-top: 24px; padding: 20px; border: 1px solid #9bb6a5; border-radius: 10px; background: #f3faf5; }
+.confirmation h2 { margin-top: 0; font-size: 1.25rem; }
+.confirmation dl { display: grid; grid-template-columns: minmax(110px, .7fr) 1.3fr; gap: 10px; }
+.confirmation dt { font-weight: 700; }
+.confirmation dd { margin: 0; overflow-wrap: anywhere; }
+.secondary-button { margin-top: 12px; background: #34445f; }
+footer { margin: 22px auto 0; text-align: center; color: #48556b; font-size: .85rem; }
+[hidden] { display: none !important; }
+@media (min-width: 700px) {
+  .page { padding: 52px 24px; }
+  .form-card { padding: 38px 42px; }
+}
